@@ -1,0 +1,45 @@
+# Ignore the following files and directories
+run_dbt.sh
+dbt/dev.duckdb
+dbt/medallion/dev.duckdb
+dbt/medallion/dbt_project.yml
+dbt/medallion/load_venv.sh
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore virtual environment directories
+.env
+venv/
+.env/
+env/
+*.venv
+
+# Ignore dbt target and dbt packages directories
+dbt/medallion/target/
+dbt/medallion/dbt_packages/
+
+# Ignore DuckDB database files
+*.duckdb
+data/warehouse.duckdb
+dbt/dev.duckdb
+dbt/medallion/dev.duckdb
+
+# Ignore IDE specific files
+.vscode/
+.idea/
+*.iml
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+
+# Ignore log files
+*.log
+
+# DBT specific ignores
+dbt/.user.yml
+dbt/medallion/.user.yml
+dbt/medallion/profiles.yml
+dbt/profiles.yml
